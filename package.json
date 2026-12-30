@@ -78,7 +78,7 @@
     "shortid": "^2.2.16",
     "superheroes": "^4.0.0",
     "svelte": "^5.0.0",
-    "tstyche": "^7.0.0"
+    "tstyche": "^8.0.0"
   },
   "publishConfig": {
     "access": "public"
